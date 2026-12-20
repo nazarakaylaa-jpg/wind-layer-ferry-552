@@ -1,0 +1,5 @@
+out/
+out-a/
+out-b/
+*.log
+.DS_Store

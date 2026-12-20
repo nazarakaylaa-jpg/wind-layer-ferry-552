@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WIND-LAYER FERRY: 552 routes, 6 wind bands</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; background: #06283f;
+    overflow: hidden; font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  }
+  #stage {
+    position: fixed; inset: 0; display: flex;
+    align-items: center; justify-content: center;
+    background: radial-gradient(120% 120% at 50% 30%, #0d4d73 0%, #06283f 70%);
+  }
+  canvas {
+    display: block; border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+    background: #0d5f86; cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game-canvas" width="1280" height="720" aria-label="Wind-Layer Ferry flight game"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
